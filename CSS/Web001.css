@@ -1,0 +1,77 @@
+.pot{
+    font-family: Arial, Helvetica, sans-serif;
+    color: purple;
+    text-decoration-line: underline;
+    border-left: 4px 2px solid purple;
+    margin: 1px;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.get{
+    margin: 0;
+    display: block;
+}
+
+.front-background{
+    background-image: url(../Image/moment.jpg);
+    height: 1000px;
+}
+
+.gradient-color{
+    position: relative;
+    background-repeat: no-repeat;
+    width:100%;
+    min-width: 100%;
+    position: relative;
+    background-position: center center;
+    background-size: cover;
+    -webkit-background-size:cover;
+    -moz-background-size:cover;
+    -o-background-size:cover;
+    z-index: -1;
+}
+
+.gradient-color:before{
+    content:"";
+    position:absolute;
+    height:100%;
+    left:0;
+    top:0;
+    right:0;
+    bottom:0;
+}
+.gradient-color:before{
+    background:linear-gradient(to the right, blue, red)
+}
+.nav{
+    background-color: aqua;
+}
+
+.page{
+    font-weight: 600;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: black;
+    text-decoration-line: none;
+
+
+    }
+.page2{
+    font-size: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:blue;
+    padding: 7px;
+}
+
+.purch{
+    background-color: green;
+    color: white;
+    border: none;
+   padding: 9px;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-weight: 600;
+   text-decoration-line: none;
+    
+
+
+}
